@@ -1,0 +1,158 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(8, 27, 45, 0.55);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.modal {
+  position: relative;
+  width: min(680px, 100%);
+  max-height: 92vh;
+  overflow: auto;
+  border-radius: 18px;
+  border: 1px solid #dbe5f4;
+  background: #fff;
+  padding: 18px;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: #f0f4fa;
+  cursor: pointer;
+}
+
+.title {
+  margin: 6px 0 14px;
+}
+
+.summary {
+  border: 1px solid #e0e8f5;
+  border-radius: 12px;
+  background: #f8fbff;
+  padding: 12px;
+}
+
+.summaryTitle {
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+.summaryRow,
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 7px;
+  color: #3a597d;
+}
+
+.totalRow {
+  margin: 10px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid #d9e5f3;
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: #13345a;
+}
+
+.form {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.field:nth-child(4) {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  font-size: 0.84rem;
+  color: #496888;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  border: 1px solid #ccd9ea;
+  border-radius: 10px;
+  padding: 10px;
+  font: inherit;
+}
+
+.inputError {
+  border-color: #e74d73 !important;
+}
+
+.errMsg {
+  color: #c7375d;
+  font-size: 12px;
+}
+
+.submitErr {
+  margin: 10px 0 0;
+  color: #ba2148;
+}
+
+.submitBtn {
+  margin-top: 14px;
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #2084ff, #1670df);
+  cursor: pointer;
+}
+
+.submitBtn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.success {
+  padding-top: 8px;
+  text-align: center;
+}
+
+.successIcon {
+  font-size: 2rem;
+}
+
+.orderPill {
+  display: inline-block;
+  margin-top: 6px;
+  border-radius: 999px;
+  padding: 8px 12px;
+  color: #0d5dbe;
+  background: #e8f2ff;
+  font-weight: 700;
+}
+
+.successNote {
+  color: #4d6d90;
+}
+
+@media (max-width: 680px) {
+  .form {
+    grid-template-columns: 1fr;
+  }
+}
